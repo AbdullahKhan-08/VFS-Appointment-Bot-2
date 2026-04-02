@@ -1,0 +1,76 @@
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# IDEs/System
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Node.js / React (Dashboard)
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log
+dashboard/.next/
+dashboard/out/
+
+# Application Specific Caches & VFS Configs
+browser_profile/
+logs/
+demo_logs/
+app.log
+test_vfs_post_login_out.txt
+config/config.ini
+
+# Databases & Sensitive Local Data
+*.db
+*.sqlite3
+*.sqlite
+*.backup
+profiles.json
+profiles.json.backup
+exports/
+*.csv
+
+# UI Automation Artefacts
+*.png
+*.html
